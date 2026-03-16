@@ -1,41 +1,45 @@
 # Weather App
 
-A modern, responsive weather application built with HTML, CSS, and JavaScript. It allows users to search for weather information by city name and displays temperature, humidity, and weather description.
+A simple and responsive Weather Application built using HTML, CSS and JavaScript.  
+This app allows users to search for a city and view real-time weather information such as temperature, humidity and weather conditions.
 
 ## Features
 
-- City search input
-- Fetches weather data from OpenWeatherMap API
-- Displays temperature, humidity, and weather description
-- Responsive UI design
+- Search weather by city name
+- Fetch real-time weather data using OpenWeather API
+- Display temperature, humidity and weather description
+- Simple and responsive user interface
 - Error handling for invalid city names
-
-## Setup
-
-### 1. Get an API Key
-
-1. Go to [OpenWeatherMap](https://openweathermap.org/) and sign up for a free account.
-2. Once logged in, go to the API keys section in your account.
-3. Generate a new API key.
-4. Copy the API key.
-
-### 2. Add API Key to the Project
-
-1. Open `script.js` in your code editor.
-2. Find the line: `const apiKey = 'YOUR_API_KEY_HERE';`
-3. Replace `'YOUR_API_KEY_HERE'` with your actual API key from OpenWeatherMap.
-
-### 3. Run the Project
-
-1. Open `index.html` in your web browser.
-2. The app will load and you can start searching for weather information.
 
 ## Technologies Used
 
 - HTML5
-- CSS3 (with modern features like backdrop-filter)
-- JavaScript (ES6+ with async/await)
+- CSS3
+- JavaScript (ES6)
+- OpenWeather API
+
+## Setup Instructions
+
+### 1. Get an API Key
+
+1. Go to the OpenWeather website.
+2. Create a free account.
+3. Generate your API key from the dashboard.
+
+### 2. Add API Key
+
+Open `script.js` and replace the following line:
+
+const apiKey = "YOUR_API_KEY"
+
+with your actual API key.
+
+### 3. Run the Project
+
+1. Download or clone the repository.
+2. Open `index.html` in your browser.
+3. Enter a city name to get real-time weather information.
 
 ## API Used
 
-- [OpenWeatherMap API](https://openweathermap.org/api)
+OpenWeather API is used to fetch real-time weather data for different cities.
